@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quest js intermediario</title>
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+</head>
+<body>
+    <main class="container">
+        <div class="informacao">
+            <h2 class="titulo">FICOU COM DÚVIDA? 
+                <span>NOS MANDE UMA MENSAGEM!</span>
+            </h2>
+                <p class="texto">caso tenha ficado com qualquer dúvida basta nos mandar uma mensagem e entraremos em contato em menos de 24h.</p>
+        </div>
+       
+        <div class="formulario">
+            <label for="nome"></label>
+            <input type="text" id="nome" name="nome" placeholder="Nome completo *" class="campo">
+            <p class="obrigatorio"></p>
+
+            <label for="email"></label>
+            <input type="email" name="email" id="email" placeholder="Email *" class="campo">
+            <p class="obrigatorio"></p>
+
+            <label for="telefone"></label>
+            <input type="tel" name="telefone" id="telefone" placeholder="Telefone *" class="campo">
+            <p class="obrigatorio"></p>
+
+            <label for="mensagem"></label>
+            <textarea name="mensagem" id="mensagem"  placeholder="Mensagem *"  class="campo"></textarea>
+            <p class="obrigatorio"></p>
+
+            <p class="campo-obrigatorio">*campos obrigatórios</p>
+
+            <button class="botao">Enviar</button>
+        </div> 
+    </main>
+
+    <script src="./src/js/script.js"></script>
+</body>
+</html>
